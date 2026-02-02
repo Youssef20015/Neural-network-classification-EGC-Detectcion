@@ -1,0 +1,10 @@
+dropout: 0.12165690880471725
+hidden_sizes:
+- 512
+- 128
+- 32
+input_size: 187
+learning_rate: 0.0013632245543959785
+num_classes: 5
+optimizer_name: Adam
+weight_decay: 2.6454914805370166e-05
